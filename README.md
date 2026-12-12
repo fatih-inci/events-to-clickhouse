@@ -1,6 +1,6 @@
 # events-to-clickhouse
 
-[![CI](https://github.com/fatih255/events-to-clickhouse/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih255/events-to-clickhouse/actions/workflows/ci.yml)
+[![CI](https://github.com/fatih-inci/events-to-clickhouse/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih-inci/events-to-clickhouse/actions/workflows/ci.yml)
 
 Popup analytics events go from an HTTP collector through SQS into ClickHouse, with a materialized view for daily campaign metrics and the same dataset in Postgres for comparison.
 
