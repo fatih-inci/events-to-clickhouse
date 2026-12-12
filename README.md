@@ -88,3 +88,7 @@ Integration tests send events through the collector, SQS and the writer into Cli
 ## License
 
 MIT
+
+---
+
+Made by [Fatih İnci](https://fatihinci.com).
